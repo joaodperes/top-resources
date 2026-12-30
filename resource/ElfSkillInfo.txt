@@ -1,0 +1,16 @@
+//ID	Name	Type	Level
+1	Basic Health	1	1
+2	Intermediate Health	1	2
+3	Advanced Health	1	3
+4	Basic Mana	2	1
+5	Intermediate Mana	2	2
+6	Advanced Mana	2	3
+7	Basic Magic Power	3	1
+8	Intermediate Magic Power	3	2
+9	Advanced Magic Power	3	3
+10	Basic Recovery	4	1
+11	Intermediate Recovery	4	2
+12	Advanced Recovery	4	3
+13	Basic Meditation	5	1
+14	Intermediate Meditation	5	2
+15	Advanced Meditation	5	3

@@ -1,0 +1,13 @@
+//spawnid	startpos	endpos	direction	monsterID	count	Rfprobability	RFTime	commotion	note	Region ID
+1	1300,1000	14800,14700	-1	75,204,223,218,503,270	3,18,13,3,31,9	100,100,100,100,100,100	60,60,60,60,60,60	40	0
+2	18900,1000	32400,14800	-1	75,204,218,270,243,37,221	18,9,3,18,36,9,1	100,100,100,100,100,100,100	60,60,60,60,60,60,3600	40	0
+3	37200,1700	49600,14500	-1	75,204,218,270,243,503,37,37	3,9,3,9,13,13,36,1	100,100,100,100,100,100,100,100	60,60,60,60,60,60,60,3600	40	0
+//75 - Mystic Shrub
+//82 - Vampire Bat -> 204 Rock Golem
+//93 - Bandit -> 223 Terra Guard
+//218 - Dry Mystic Shrub 
+//253 - Mud Monster -> 503 Dark Mud Monster
+//88 - Miner Mole -> 270 Undead Archer
+//243 - Ninja Mole
+//37 - Pumpkin Knight
+//221 - Ancient Mystic Shrub

@@ -1,0 +1,5 @@
+function InitGarnerEntity()
+
+end
+
+InitGarnerEntity()

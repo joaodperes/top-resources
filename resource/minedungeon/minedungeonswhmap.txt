@@ -1,0 +1,5 @@
+//ID	binded entity ID	incident type	entity placement location	entity placement direction	Target map name	Target map location	Activate Determinant Requirement	Name
+//1	193	1	20123,14196	-1	minedungeon	38675,12625	1	Silver Mine 2 - Silver Mine 3
+//2	193	1	37934,12443	-1	minedungeon	20836,13475	1	Silver Mine 3 - Silver Mine 2
+//3	193	1	48389,3127	-1	minedungeon	2875,12725	1	Silver Mine 3 to Abandoned Mine 2
+//4	193	1	2425,13675	-1	minedungeon	47425,3125	1	Abandoned Mine 2 - Silver Mine 3

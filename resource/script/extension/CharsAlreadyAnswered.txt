@@ -1,0 +1,28 @@
+return {
+-- Table: {1}
+{
+   [17]={2},
+   [22]={3},
+   [20]={4},
+},
+-- Table: {2}
+{
+   true,
+   true,
+   [5]=true,
+},
+-- Table: {3}
+{
+   true,
+   [3]=true,
+   [4]=true,
+   [5]=true,
+   [6]=true,
+},
+-- Table: {4}
+{
+   [3]=true,
+   [4]=true,
+   [5]=true,
+},
+}
